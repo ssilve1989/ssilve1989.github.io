@@ -3,14 +3,6 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Native form controls, scrollbars and overscroll follow the theme */
-:root {
-	color-scheme: light;
-}
-:root.dark {
-	color-scheme: dark;
-}
-
 /* Site palette. Defined on .dark (not :root.dark) so a section can opt into
    the dark palette locally, like the contact band. */
 :root {
@@ -34,6 +26,14 @@
 	--line: #3a475c;
 	--signal: #93b4ff;
 	--signal-soft: #1e2b45;
+}
+
+/* Native form controls, scrollbars and overscroll follow the theme */
+:root {
+	color-scheme: light;
+}
+:root.dark {
+	color-scheme: dark;
 }
 
 @theme inline {
